@@ -1,6 +1,9 @@
 export default {
   // Navigation
   nav: {
+    restocking: '補充',
+    reports: 'レポート',
+    backlog: 'バックログ',
     overview: '概要',
     inventory: '在庫',
     orders: '注文',
@@ -112,6 +115,11 @@ export default {
     onTimeDelivery: '定時配達',
     itemsCount: '{count}件',
     quantity: '数量',
+    submittedOrders: '送信済み補充注文',
+    noSubmittedOrders: '送信済みの補充注文はまだありません。',
+    leadTime: 'リードタイム',
+    leadTimeDays: '{days}日',
+    created: '送信日',
     table: {
       orderNumber: '注文番号',
       orderId: '注文ID',
@@ -189,6 +197,89 @@ export default {
   },
 
   // Filters
+  restocking: {
+    title: '補充',
+    description: '予測需要の高い品目に予算を割り当てます',
+    budget: '利用可能な予算',
+    budgetHint: 'すべての予測需要をカバーするには {amount} 必要です',
+    allocated: '割当額',
+    remaining: '残額',
+    itemsSelected: '選択品目数',
+    maxLeadTime: '最長リードタイム',
+    recommendations: '推奨補充品目',
+    noRecommendations: '予算を増やすと推奨品目が表示されます。',
+    placeOrder: '注文する',
+    placing: '注文中...',
+    orderPlaced: '注文 {number} を送信しました。{days}日後に納品予定です。注文タブで確認できます。',
+    orderFailed: '注文に失敗しました: {error}',
+    table: {
+      sku: 'SKU',
+      item: '品目',
+      trend: '傾向',
+      forecast: '予測',
+      onHand: '在庫数',
+      needed: '必要数',
+      quantity: '注文数',
+      unitCost: '単価',
+      lineTotal: '小計',
+      leadTime: 'リードタイム'
+    }
+  },
+
+  reports: {
+    title: 'パフォーマンスレポート',
+    description: '四半期の業績指標と月次トレンドを表示',
+    quarterlyPerformance: '四半期パフォーマンス',
+    monthlyRevenueTrend: '月次売上推移',
+    monthOverMonth: '前月比分析',
+    noData: '選択したフィルターに該当するデータはありません。',
+    table: {
+      quarter: '四半期',
+      totalOrders: '総注文数',
+      totalRevenue: '総売上',
+      avgOrderValue: '平均注文額',
+      fulfillmentRate: 'フルフィルメント率',
+      month: '月',
+      orders: '注文数',
+      revenue: '売上',
+      change: '増減',
+      growthRate: '成長率'
+    },
+    stats: {
+      totalRevenue: '総売上（年初来）',
+      avgMonthlyRevenue: '月平均売上',
+      totalOrders: '総注文数（年初来）',
+      bestQuarter: '最高業績の四半期'
+    }
+  },
+
+  backlog: {
+    title: 'バックログ管理',
+    description: '在庫不足を追跡して解決します',
+    highPriority: '高優先度',
+    mediumPriority: '中優先度',
+    lowPriority: '低優先度',
+    totalItems: 'バックログ総数',
+    items: 'バックログ品目',
+    allFulfilled: 'バックログはありません。すべての注文を処理できます。',
+    unitsShort: '{count}個不足',
+    noItems: 'バックログはありません。',
+    table: {
+      orderId: '注文ID',
+      sku: 'SKU',
+      itemName: '品目名',
+      needed: '必要数',
+      available: '在庫数',
+      shortage: '不足数',
+      daysDelayed: '遅延日数',
+      priority: '優先度',
+      purchaseOrder: '発注書'
+    },
+    hasPO: '発注済み',
+    noPO: 'なし',
+    daysCount: '{count}日'
+  },
+
   filters: {
     timePeriod: '期間',
     location: '場所',
